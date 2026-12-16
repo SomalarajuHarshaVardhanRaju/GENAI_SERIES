@@ -1,0 +1,269 @@
+{
+  "input": {
+    "messages": [
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "ai",
+        "name": "string",
+        "id": "string",
+        "tool_calls": [
+          {
+            "name": "string",
+            "args": {
+              "additionalProp1": {}
+            },
+            "id": "string",
+            "type": "tool_call",
+            "additionalProp1": {}
+          }
+        ],
+        "invalid_tool_calls": [
+          {
+            "type": "invalid_tool_call",
+            "id": "string",
+            "name": "string",
+            "args": "string",
+            "error": "string",
+            "index": 0,
+            "extras": {
+              "additionalProp1": {}
+            },
+            "additionalProp1": {}
+          }
+        ],
+        "usage_metadata": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "input_token_details": {
+            "audio": 0,
+            "cache_creation": 0,
+            "cache_read": 0,
+            "additionalProp1": {}
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0,
+            "additionalProp1": {}
+          },
+          "additionalProp1": {}
+        },
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "human",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "chat",
+        "name": "string",
+        "id": "string",
+        "role": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "system",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "function",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "tool",
+        "name": "string",
+        "id": "string",
+        "tool_call_id": "string",
+        "artifact": "string",
+        "status": "success",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "AIMessageChunk",
+        "name": "string",
+        "id": "string",
+        "tool_calls": [
+          {
+            "name": "string",
+            "args": {
+              "additionalProp1": {}
+            },
+            "id": "string",
+            "type": "tool_call",
+            "additionalProp1": {}
+          }
+        ],
+        "invalid_tool_calls": [
+          {
+            "type": "invalid_tool_call",
+            "id": "string",
+            "name": "string",
+            "args": "string",
+            "error": "string",
+            "index": 0,
+            "extras": {
+              "additionalProp1": {}
+            },
+            "additionalProp1": {}
+          }
+        ],
+        "usage_metadata": {
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "total_tokens": 0,
+          "input_token_details": {
+            "audio": 0,
+            "cache_creation": 0,
+            "cache_read": 0,
+            "additionalProp1": {}
+          },
+          "output_token_details": {
+            "audio": 0,
+            "reasoning": 0,
+            "additionalProp1": {}
+          },
+          "additionalProp1": {}
+        },
+        "tool_call_chunks": [
+          {
+            "name": "string",
+            "args": "string",
+            "id": "string",
+            "index": 0,
+            "type": "tool_call_chunk",
+            "additionalProp1": {}
+          }
+        ],
+        "chunk_position": "last",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "HumanMessageChunk",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "ChatMessageChunk",
+        "name": "string",
+        "id": "string",
+        "role": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "SystemMessageChunk",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "FunctionMessageChunk",
+        "name": "string",
+        "id": "string",
+        "additionalProp1": {}
+      },
+      {
+        "content": "string",
+        "additional_kwargs": {
+          "additionalProp1": {}
+        },
+        "response_metadata": {
+          "additionalProp1": {}
+        },
+        "type": "ToolMessageChunk",
+        "name": "string",
+        "id": "string",
+        "tool_call_id": "string",
+        "artifact": "string",
+        "status": "success",
+        "additionalProp1": {}
+      }
+    ]
+  },
+  "config": {},
+  "kwargs": {
+    "additionalProp1": {}
+  }
+}
